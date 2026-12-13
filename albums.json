@@ -1,4 +1,9 @@
 {
-  "albums": [],
+  "albums": [
+    {
+      "id": "amxm5ogwp7hb",
+      "name": "1"
+    }
+  ],
   "assign": {}
 }
